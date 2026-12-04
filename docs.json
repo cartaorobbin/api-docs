@@ -35,7 +35,7 @@
           },
           {
             "tab": "Referência da API",
-            "openapi": "https://bff-partner.io.robbin.com.br/api/v1/openapi.json"
+            "openapi": "https://bff-partner.io.robbin.com.br/api/v2/openapi.json"
           }
         ]
       },
